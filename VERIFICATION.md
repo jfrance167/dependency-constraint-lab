@@ -1,6 +1,10 @@
 # Verification — October5,2026
 
-Windows CPython3.13.7 only. Actual no-install command:
+This record describes the original Windows CPython 3.13.7 run. The full verifier
+requires `research/reuse-receipt.json`, which is absent from the public snapshot.
+Use the [README commands](README.md#run-without-installation) to run the public tests.
+
+Original local command:
 `python -I scripts/verify_project.py` from this directory. Current receipt is
 evidence/receipt.json; its raw_directory retains stdout/stderr, compiler/SAST/
 growth/mutation and normal/O/restored logs. No hosted or other-runtime run.

@@ -11,10 +11,11 @@ python -I lab.py examples/touch-open.input.json
 python -I lab.py examples/build-equal.input.json --output fresh-report.json
 python -I scripts/run_tests.py
 python -I -O scripts/run_tests.py
-python -I scripts/verify_project.py
 ```
 
-The verifier requires Bandit already installed on this interpreter. It installs nothing and retains raw logs in fresh `.verification-work` directories. It executes owned tests, never candidate data. Existing, empty and missing-parent output destinations fail.
+Use a fresh output file in an existing directory. The CLI rejects existing files, empty paths and missing parent directories.
+
+The full `scripts/verify_project.py` run also requires Bandit and a private reuse receipt omitted from this snapshot. See the [publication review](PUBLICATION.md) for the scope of the public checks.
 
 ## Input and interpretation
 
@@ -38,9 +39,9 @@ Pure `admission.py` bounds bytes/native trees; `version.py` strict SemVer; `boun
 
 ## Evidence and learning
 
-- [Plan](PLAN.md), [Research](RESEARCH.md), [State](STATE.md).
+- [Plan](PLAN.md) and [project state](STATE.md).
 - [Verification](VERIFICATION.md), [Review](REVIEW.md), [Decisions](DECISIONS.md), [Learning](LEARNING.md).
-- [Draft review](research/worker-review.md): rejected local draft; unavailable verified-free remote readiness, zero remote inference.
+- [Research notes](RESEARCH.md) summarize the rejected local draft. No remote inference was used.
 - [Attribution](ATTRIBUTION.md): MIT original code and reviewed owned SemVer/helper reuse; licensed inert upstream research captures.
 
 Codex assisted research, implementation, tests and implementing-agent self-review. Finite synthetic learning model, no independent audit/production certification. No publication, hosted checks, real packages or upstream execution claimed.
