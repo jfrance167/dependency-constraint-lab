@@ -40,7 +40,7 @@ Pure `admission.py` bounds bytes/native trees; `version.py` strict SemVer; `boun
 
 - [Plan](PLAN.md), [Research](RESEARCH.md), [State](STATE.md).
 - [Verification](VERIFICATION.md), [Review](REVIEW.md), [Decisions](DECISIONS.md), [Learning](LEARNING.md).
-- [Draft review](research/worker-review.md): rejected local draft; unavailable verified-free remote readiness, zero remote inference.
+- [Research notes](RESEARCH.md) summarize the rejected local draft. No remote inference was used.
 - [Attribution](ATTRIBUTION.md): MIT original code and reviewed owned SemVer/helper reuse; licensed inert upstream research captures.
 
 Codex assisted research, implementation, tests and implementing-agent self-review. Finite synthetic learning model, no independent audit/production certification. No publication, hosted checks, real packages or upstream execution claimed.
